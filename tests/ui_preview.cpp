@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Rasterize the exact Xbox screen for visual review without the Xbox graphics API.
 // Draws Dear ImGui's triangles in software and writes a 1280x720 BMP.
 // Usage: ui-preview out.bmp [idle|run|disk|ftp|ftpon|error|net|diskidle|settings]

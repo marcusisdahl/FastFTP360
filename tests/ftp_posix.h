@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Just enough of Win32 and Winsock to build shared/ftp.cpp, shared/bench.cpp
 // and tests/ftp_host.cpp on Linux or macOS, so tests/ftp.py runs without
 // Windows. Force-included with -include; the Xbox and Windows builds never

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Dear ImGui renderer for the Xbox 360's Direct3D. The stock imgui_impl_dx9
 // relies on FVF vertices and fixed-function texture stages, which the 360
 // does not have, so this draws with a small shader pair instead.

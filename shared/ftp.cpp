@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Minimal passive-mode FTP server for throughput tests. The optional login is
 // sent unencrypted, so it must only be armed on a trusted LAN.
 #include "ftp.h"

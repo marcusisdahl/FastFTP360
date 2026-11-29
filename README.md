@@ -33,6 +33,8 @@ FastFTP360 is experimental homebrew. Read [Safety](#safety) before using it on f
 - [Safety](#safety)
 - [Build from source](#build-from-source)
 - [Project history](#project-history)
+- [Support](#-support)
+- [License](#-license)
 
 ## Quick start
 
@@ -215,6 +217,12 @@ To build the PC app and run the host tests without the Xbox SDK (needs Python 3)
 
 FastFTP360 grew out of **NetBench360**, a network benchmark for testing USB Ethernet drivers on the Xbox 360. Its FTP server turned out to be faster than Aurora's, so it became its own project. Version 0.4.0 renamed the XEX, the PC app and the Visual Studio solution to FastFTP, and they were renamed again to FastFTP360 after 0.4.1 so the name is easier to tell apart from other FTP tools.
 
-## License
+## ☕ Support
 
-MIT, see [LICENSE](LICENSE). Xbox 360 SDK components are not included and keep their own terms. This project is not affiliated with Microsoft.
+If FastFTP360 sped up your transfers to the Xbox 360, you can [buy me a coffee](https://buymeacoffee.com/marcusisdahl). Thank you!
+
+## 📄 License
+
+GNU General Public License v3.0 or later, see [LICENSE](LICENSE), with an [extra permission](LICENSE-XDK-EXCEPTION.md) to link the Xbox app against the Xbox 360 SDK's libraries. Dear ImGui (MIT, `third_party/imgui/LICENSE.txt`) and the Roboto font (Apache 2.0, `third_party/fonts/LICENSE-Roboto.txt`) keep their own licenses, which are compatible. No Microsoft code, firmware or Xbox 360 SDK files are included.
+
+Not affiliated with or endorsed by Microsoft. Xbox and Xbox 360 are trademarks of Microsoft. FastFTP360 gives anyone who logs in read and write access to every drive on your console, including the system partitions, over an unencrypted connection; use it at your own risk, and read [Safety](#safety) first.
