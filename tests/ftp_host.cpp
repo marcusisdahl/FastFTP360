@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Runs the SAME FTP server source on Windows loopback for protocol tests.
 // Usage: ftp-host [--speed <MiB/s> | --download-speed <MiB/s>] [--disk <uncached block bytes>]
 //                 <port> <folder served as /HDD> <sessions> [user password]

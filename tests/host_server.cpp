@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Runs the SAME session engine on Windows loopback for protocol verification.
 #include "../shared/bench.h"
 #include <stdio.h>

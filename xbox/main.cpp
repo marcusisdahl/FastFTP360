@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #include <xtl.h>
 #include <d3dx9.h>
 #include <stdio.h>

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Xbox screen drawn with Dear ImGui. Everything is laid out for a 1280x720
 // back buffer, inside the title-safe area (central 90%).
 #include "ui.h"

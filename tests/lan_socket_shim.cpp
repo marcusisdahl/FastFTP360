@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #include "lan_socket_shim.h"
 #undef setsockopt
 #undef send

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #pragma once
 struct ImDrawData;
 // Call after nb::InitUi(), once the device exists. Builds the font texture.
