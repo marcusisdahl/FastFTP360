@@ -1,6 +1,7 @@
 # Makes the release files from a finished .\build.ps1, in build\:
 #   FastFTP360-<version>.zip  for the GitHub release: the XEX and the network test's PC app.
-#   FastFTP360-<version>.7z   for the Xbox 360 Homebrew Store: the XEX, readme.txt and LICENSE.txt,
+#   FastFTP360-<version>.7z   for the Xbox 360 Homebrew Store: the XEX, readme.txt, LICENSE.txt and
+#                             LICENSE-XDK-EXCEPTION.txt,
 #                             which the store unpacks into Apps\FastFTP360\.
 #   FastFTP360-<version>.ini  the store entry for that 7z (from consolemods.ini).
 # The version comes from the app's own screen header in shared\ui.cpp.
@@ -24,6 +25,7 @@ try {
     New-Item -ItemType Directory -Force $stage | Out-Null
     Copy-Item -LiteralPath $xex -Destination $stage -Force
     Copy-Item -LiteralPath LICENSE -Destination "$stage\LICENSE.txt" -Force
+    Copy-Item -LiteralPath LICENSE-XDK-EXCEPTION.md -Destination "$stage\LICENSE-XDK-EXCEPTION.txt" -Force
     (Get-Content -Raw store\readme.txt).Replace('@VERSION@', $version) | Set-Content -NoNewline -Encoding ascii "$stage\readme.txt"
     # The files go at the top of the archives, with no folder around them:
     # the store unpacks the 7z into the entry's path itself.
@@ -37,5 +39,7 @@ try {
     $sizeText = if ($size -ge 1MB) { ($size / 1MB).ToString('0.#', [Globalization.CultureInfo]::InvariantCulture) + 'MB' } else { [string][math]::Ceiling($size / 1KB) + 'KB' }
     (Get-Content -Raw store\consolemods.ini).Replace('@VERSION@', $version).Replace('@SIZE@', $sizeText) | Set-Content -NoNewline -Encoding ascii "$out\$name.ini"
     Write-Host "Made build\$name.zip, build\$name.7z ($sizeText) and build\$name.ini."
-    Write-Host "Attach the zip and the 7z to the GitHub release $version. The ini's dataurl points at the 7z there."
+    Write-Host "Attach build\xbox\FastFTP360.xex, build\windows\FastFTP360-PC.exe, the zip and the 7z to the GitHub release $version."
+    Write-Host "The ini's dataurl points at the 7z there."
+    Get-FileHash -Algorithm SHA256 -LiteralPath $xex, $pc, "$out\$name.zip", "$out\$name.7z" | ForEach-Object { '{0}  {1}' -f $_.Hash, (Split-Path -Leaf $_.Path) }
 } finally { Pop-Location }
